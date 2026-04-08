@@ -19,7 +19,7 @@ class MyThread2 extends Thread {
     public void run() { t.printTable(100); }
 }
 
-public class ThreadSynchronization {
+public class SynchronizationDemo {
     public static void main(String[] args) {
         Table obj = new Table();
         MyThread1 t1 = new MyThread1(obj);
